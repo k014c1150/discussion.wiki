@@ -6,5 +6,5 @@ ROOM_MEMBER 文字列配列　初期値NULL<br>
 
 
 
-create table user(id int primary key, name char(20));
-create table room(id int primary key,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int, ROOM_NUMBER char(20));
+create table user(id int primary key, name char(20));<br>
+create table room(id int primary key,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int, ROOM_NUMBER char(20));<br>
