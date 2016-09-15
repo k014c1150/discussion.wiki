@@ -17,5 +17,5 @@ show databases; show tables;で確認できる<br>
 ルームでのユーザ名　未使用<br>
 create table user2(id int primary key, name1 char(20), name2 char(20) , name3 char(20) , name4 char(20) , name5 char(20))<br>
 
-ルームデータサンプル(コピーしてロビー確認やメインの画面の時に使って)
+ルームデータサンプル(コピーしてロビー確認やメインの画面の時に使って)<br>
 insert into room (ROOM_NAME,ROOM_STATE,ROOM_TYPE) values("testroom1",0,2);
