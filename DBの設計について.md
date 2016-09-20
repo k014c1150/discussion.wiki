@@ -10,7 +10,7 @@ use db;<br>
 ユーザ名<br>
 create table user(id int primary key, name char(20));<br>
 ルーム情報<br>
-create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int);<br>
+create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int,ROOM_NUMBER int,ROOM_MEMBER_CAP int);<br>
 
 show databases; show tables;で確認できる<br>
 
