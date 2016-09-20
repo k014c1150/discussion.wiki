@@ -2,6 +2,8 @@ id　int プライマリキー<br>
 ROOM_NAME 文字列　初期値null<br>
 ROOM_STATE 文字列　初期値NULL<br>
 ROOM_TYPE int    初期値null<br>
+ROOM_MEMBER int 初期値null 現在のルーム人数<br> 
+ROOM_MEMBER_CAP int 初期値null ルーム人数上限<br>
 
 _Todo:どのユーザーがどの部屋にいるか、の判別はどうするか_
 
@@ -10,7 +12,7 @@ use db;<br>
 ユーザ名<br>
 create table user(id int primary key, name char(20));<br>
 ルーム情報<br>
-create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int,ROOM_NUMBER int,ROOM_MEMBER_CAP int);<br>
+create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int,ROOM_MEMBER int,ROOM_MEMBER_CAP int);<br>
 
 show databases; show tables;で確認できる<br>
 
