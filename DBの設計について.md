@@ -12,12 +12,26 @@ use db;<br>
 ユーザ名<br>
 create table user(id int primary key, name char(20));<br>
 ルーム情報<br>
-create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE char(20),ROOM_TYPE int,ROOM_MEMBER int,ROOM_MEMBER_CAP int);<br>
-
+create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE bool,ROOM_TYPE int,ROOM_MEMBER int,ROOM_MEMBER_CAP int);
+<br>
+<br>
+DBの構造<br>
++-----------------+------------+------+-----+---------+----------------+<br>
+| Field           | Type       | Null | Key | Default | Extra          |<br>
++-----------------+------------+------+-----+---------+----------------+<br>
+| id              | int(11)    | NO   | PRI | NULL    | auto_increment |<br>
+| ROOM_NAME       | char(20)   | YES  |     | NULL    |                |<br>
+| ROOM_STATE      | tinyint(1) | YES  |     | NULL    |                |<br>
+| ROOM_TYPE       | int(11)    | YES  |     | NULL    |                |<br>
+| ROOM_MEMBER     | int(11)    | YES  |     | NULL    |                |<br>
+| ROOM_MEMBER_CAP | int(11)    | YES  |     | NULL    |                |<br>
++-----------------+------------+------+-----+---------+----------------+<br>
+<br>
+<br>
 show databases; show tables;で確認できる<br>
 
 ルームでのユーザ名　未使用<br>
 create table user2(id int primary key, name1 char(20), name2 char(20) , name3 char(20) , name4 char(20) , name5 char(20))<br>
 
 ルームデータサンプル(コピーしてロビー確認やメインの画面の時に使って)<br>
-insert into room (ROOM_NAME,ROOM_STATE,ROOM_TYPE) values("testroom1",0,2,0.5);
+INSERT INTO room(ROOM_NAME,ROOM_STATE,ROOM_TYPE,ROOM_MEMBER,ROOM_MEMBER_CAP) VALUES("testroom1",true,2,0,5);
