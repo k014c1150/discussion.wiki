@@ -10,12 +10,13 @@ _Todo:どのユーザーがどの部屋にいるか、の判別はどうする�
 create　database db;<br>
 use db;<br>
 ユーザ名<br>
-create table user(id int primary key, name char(20));<br>
+create table user(id int primary key auto_increment, name char(20),active_room_id int);<br>
 ルーム情報<br>
 create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STATE bool,ROOM_TYPE int,ROOM_MEMBER int,ROOM_MEMBER_CAP int);
 <br>
 <br>
 DBの構造<br>
+ルーム
 <table>
  <tr>
   <td>
@@ -159,6 +160,89 @@ DBの構造<br>
  </tr>
 </table>
 <br>
+user
+<table>
+ <tr>
+  <td>
+   Field
+  </td>
+  <td>
+   Type
+  </td>
+  <td>
+   Null
+  </td>
+  <td>
+   Key
+  </td>
+  <td>
+   Default
+  </td>
+  <td>
+   Extra
+  </td>
+ </tr>
+ <tr>
+  <td>
+   id
+  </td>
+  <td>
+   int(11)
+  </td>
+  <td>
+   NO
+  </td>
+  <td>
+   PRI
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   auto_increment
+  </td>
+ </tr>
+ <tr>
+  <td>
+   name
+  </td>
+  <td>
+   char(20)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td>
+ </tr>
+ <tr>
+  <td>
+   active_room_id
+  </td>
+  <td>
+   int(11)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td>
+ </tr>
+</table>
 <br>
 show databases; show tables;で確認できる<br>
 
