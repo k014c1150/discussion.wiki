@@ -16,16 +16,148 @@ create table room(id int primary key auto_increment,ROOM_NAME char(20), ROOM_STA
 <br>
 <br>
 DBの構造<br>
-+-----------------+------------+------+-----+---------+----------------+<br>
-| Field           | Type       | Null | Key | Default | Extra          |<br>
-+-----------------+------------+------+-----+---------+----------------+<br>
-| id              | int(11)    | NO   | PRI | NULL    | auto_increment |<br>
-| ROOM_NAME       | char(20)   | YES  |     | NULL    |                |<br>
-| ROOM_STATE      | tinyint(1) | YES  |     | NULL    |                |<br>
-| ROOM_TYPE       | int(11)    | YES  |     | NULL    |                |<br>
-| ROOM_MEMBER     | int(11)    | YES  |     | NULL    |                |<br>
-| ROOM_MEMBER_CAP | int(11)    | YES  |     | NULL    |                |<br>
-+-----------------+------------+------+-----+---------+----------------+<br>
+<table>
+ <tr>
+  <td>
+   Field
+  </td>
+  <td>
+   Type
+  </td>
+  <td>
+   Null
+  </td>
+  <td>
+   Key
+  </td>
+  <td>
+   Default
+  </td>
+  <td>
+   Extra
+  </td>
+ </tr>
+ <tr>
+  <td>
+   id
+  </td>
+  <td>
+   int(11)
+  </td>
+  <td>
+   NO
+  </td>
+  <td>
+   PRI
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   auto_increment
+  </td>
+ </tr>
+ <tr>
+  <td>
+   ROOM_NAME
+  </td>
+  <td>
+   char(20)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td>
+ </tr>
+ <tr>
+  <td>
+   ROOM_STATE
+  </td>
+  <td>
+   tinyint(1)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td
+ </tr>
+ <tr>
+  <td>
+   ROOM_TYPE
+  </td>
+  <td>
+   int(11)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td>
+ </tr>
+ <tr>
+  <td>
+   ROOM_MEMBER
+  </td>
+  <td>
+   int(11)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td>
+ </tr>
+ <tr>
+  <td>
+   ROOM_MEMBER_CAP
+  </td>
+  <td>
+   int(11)
+  </td>
+  <td>
+   YES
+  </td>
+  <td>
+   
+  </td>
+  <td>
+   NULL
+  </td>
+  <td>
+   
+  </td>
+ </tr>
+</table>
 <br>
 <br>
 show databases; show tables;で確認できる<br>
